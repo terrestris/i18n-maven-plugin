@@ -61,7 +61,7 @@ mvn i18n:help -Ddetail=true
 
 Artifacts are deployed manually to the terrestris Reposilite instance (`https://maven.terrestris.de/public-releases`).
 
-Add a server entry with a Reposilite token that has write access to your `~/.m2/settings.xml` the id `reposilite-repository-public-releases`:
+Add a server entry with a Reposilite token that has write access to your `~/.m2/settings.xml` for the id `reposilite-repository-public-releases`:
 
 ```xml
 <server>
