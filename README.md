@@ -59,18 +59,13 @@ mvn i18n:help -Ddetail=true
 
 # Deployment
 
-Artifacts are deployed manually to the terrestris Reposilite instance (`https://maven.terrestris.de/releases` and `https://maven.terrestris.de/snapshots`).
+Artifacts are deployed manually to the terrestris Reposilite instance (`https://maven.terrestris.de/public-releases`).
 
-Add a server entry with a Reposilite token that has write access to your `~/.m2/settings.xml` for each of the ids `reposilite-repository-releases` and `reposilite-repository-snapshots`:
+Add a server entry with a Reposilite token that has write access to your `~/.m2/settings.xml` the id `reposilite-repository-public-releases`:
 
 ```xml
 <server>
-  <id>reposilite-repository-releases</id>
-  <username>YOUR_USER</username>
-  <password>YOUR_TOKEN</password>
-</server>
-<server>
-  <id>reposilite-repository-snapshots</id>
+  <id>reposilite-repository-public-releases</id>
   <username>YOUR_USER</username>
   <password>YOUR_TOKEN</password>
 </server>
