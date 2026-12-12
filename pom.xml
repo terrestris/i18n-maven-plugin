@@ -16,15 +16,10 @@
 
   <distributionManagement>
     <repository>
-      <id>reposilite-repository-releases</id>
+      <id>reposilite-repository-public-releases</id>
       <name>terrestris Maven repository</name>
-      <url>https://maven.terrestris.de/releases</url>
+      <url>https://maven.terrestris.de/public-releases</url>
     </repository>
-    <snapshotRepository>
-      <id>reposilite-repository-snapshots</id>
-      <name>terrestris Maven repository</name>
-      <url>https://maven.terrestris.de/snapshots</url>
-    </snapshotRepository>
     <site>
       <id>github</id>
       <url>scm:git:git@github.com:terrestris/i18n-maven-plugin.git</url>
